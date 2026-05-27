@@ -1,1 +1,186 @@
+/* Configurações Gerais e Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 
+body {
+    background-color: #f4f9f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 40px 0;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #2e6f40;
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #a8e6cf;
+}
+
+/* Seção Hero - Atualizada para usar apenas Gradiente */
+.hero {
+    background: linear-gradient(135deg, #2e6f40, #1b4d22);
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h2 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.hero-content button {
+    background-color: #81c784;
+    color: #1b4d22;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.hero-content button:hover {
+    background-color: #66bb6a;
+    transform: scale(1.05);
+}
+
+/* Seções de Conteúdo */
+.section {
+    padding: 40px 0;
+}
+
+h2 {
+    color: #2e6f40;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Bloco de Destaque Textual (Substituto da Imagem) */
+.bloco-destaque {
+    background-color: #e8f5e9;
+    border-left: 6px solid #2e6f40;
+    padding: 30px;
+    border-radius: 4px;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #1b4d22;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Cards (Importância) */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-top: 5px solid #2e6f40;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #1b4d22;
+}
+
+/* Métodos */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 15px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1b4d22;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+    }
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+}
